@@ -7,7 +7,7 @@
 | CIF | 37633940 |
 | Brand | Vertatel International |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-09 |
+| LastScraped | 2026-12-10 |
 
 ## Jobs (37)
 
@@ -234,4 +234,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-09T20:17:16Z_
+_Generated at 2026-12-10T22:11:47Z_

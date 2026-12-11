@@ -7,9 +7,9 @@
 | CIF | 37633940 |
 | Brand | Vertatel International |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-10 |
+| LastScraped | 2026-12-11 |
 
-## Jobs (37)
+## Jobs (20)
 
 ### STIVUITORIST
 
@@ -113,108 +113,6 @@
 - **Location**: MAGURELE
 - **Status**: scraped
 
-### Stivuitorist
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-magurele-1733004.html](https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-magurele-1733004.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Mecanic Auto
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/mecanic-auto-in-magurele-1733003.html](https://www.jobrapid.ro/locuri-de-munca/mecanic-auto-in-magurele-1733003.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Femeie De Serviciu
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-magurele-1733002.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-magurele-1733002.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Operator Introducere, Validare Si Prelucrare Date
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/operator-introducere-validare-si-prelucrare-date-in-magurele-1733001.html](https://www.jobrapid.ro/locuri-de-munca/operator-introducere-validare-si-prelucrare-date-in-magurele-1733001.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Masinist La Masini Pentru Terasamente (ifronist)
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/masinist-la-masini-pentru-terasamente-ifronist-in-magurele-1732999.html](https://www.jobrapid.ro/locuri-de-munca/masinist-la-masini-pentru-terasamente-ifronist-in-magurele-1732999.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Muncitor Necalificat La Intretinerea De Drumuri, Sosele, Poduri, Baraje
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-intretinerea-de-drumuri-sosele-poduri-baraje-in-magurele-1732995.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-intretinerea-de-drumuri-sosele-poduri-baraje-in-magurele-1732995.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Fierar Betonist
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/fierar-betonist-in-magurele-1732993.html](https://www.jobrapid.ro/locuri-de-munca/fierar-betonist-in-magurele-1732993.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Zidar Rosar-tencuitor
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/zidar-rosar-tencuitor-in-magurele-1732990.html](https://www.jobrapid.ro/locuri-de-munca/zidar-rosar-tencuitor-in-magurele-1732990.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Sofer De Autoturisme Si Camionete
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-magurele-1732987.html](https://www.jobrapid.ro/locuri-de-munca/sofer-de-autoturisme-si-camionete-in-magurele-1732987.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Electrician In Constructii
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/electrician-in-constructii-in-magurele-1732985.html](https://www.jobrapid.ro/locuri-de-munca/electrician-in-constructii-in-magurele-1732985.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Topograf
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/topograf-in-magurele-1732982.html](https://www.jobrapid.ro/locuri-de-munca/topograf-in-magurele-1732982.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Dulgher Restaurator
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/dulgher-restaurator-in-magurele-1732979.html](https://www.jobrapid.ro/locuri-de-munca/dulgher-restaurator-in-magurele-1732979.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Sudor
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/sudor-in-magurele-1732977.html](https://www.jobrapid.ro/locuri-de-munca/sudor-in-magurele-1732977.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Instalator Apa, Canal
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/instalator-apa-canal-in-magurele-1732975.html](https://www.jobrapid.ro/locuri-de-munca/instalator-apa-canal-in-magurele-1732975.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Inginer Electrician
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/inginer-electrician-in-magurele-1732971.html](https://www.jobrapid.ro/locuri-de-munca/inginer-electrician-in-magurele-1732971.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Inginer Constructii Civile, Industriale Si Agricole
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-civile-industriale-si-agricole-in-magurele-1732969.html](https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-civile-industriale-si-agricole-in-magurele-1732969.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
-### Inginer Constructii Hidrotehnice
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-magurele-1732968.html](https://www.jobrapid.ro/locuri-de-munca/inginer-constructii-hidrotehnice-in-magurele-1732968.html)
-- **Location**: Măgurele
-- **Status**: scraped
-
 ### Inginer constructii civile/Sef Santier
 
 - **URL**: [https://www.ejobs.ro/user/locuri-de-munca/inginer-constructii-civile-sef-santier/99291629](https://www.ejobs.ro/user/locuri-de-munca/inginer-constructii-civile-sef-santier/99291629)
@@ -234,4 +132,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-10T22:11:47Z_
+_Generated at 2026-12-11T23:02:53Z_

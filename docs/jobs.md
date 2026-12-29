@@ -7,9 +7,15 @@
 | CIF | 37633940 |
 | Brand | Vertatel International |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-28 |
+| LastScraped | 2026-12-29 |
 
-## Jobs (20)
+## Jobs (21)
+
+### INSTALATOR RETELE TERMICE SI SANITARE
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477851](https://mediere.anofm.ro/app/module/mediere/job/3477851)
+- **Location**: MAGURELE
+- **Status**: scraped
 
 ### STIVUITORIST
 
@@ -132,4 +138,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-28T15:54:47Z_
+_Generated at 2026-12-29T14:44:49Z_
